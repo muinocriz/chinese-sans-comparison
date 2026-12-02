@@ -33,7 +33,7 @@
     - `✓ 已加载`：显示的确实是该字体。
     - `✗ 本机未安装` / `✗ 未加载`：当前设备上没有这款字体或字体加载失败。
 - **缺字一眼可见**：每个展示框只调用它自己的字体，缺字时退回宋体（衬线体），不会被其他黑体悄悄顶替，造成“看起来都一样”的错觉。
-- **独立字体文件**：Noto Sans SC（按字符集分片，按需加载）和 IBM Plex Sans SC 的 Regular（400）字重已独立存放在 `fonts/` 目录中，通过 `fonts/fonts.css` 加载，不依赖外部 CDN，打开页面更快且支持浏览器缓存。
+- **独立字体文件**：Noto Sans SC 和 IBM Plex Sans SC 的 Regular（400）字重各自以单个完整 `.woff2` 文件存放在 `fonts/` 目录中，通过 `fonts/fonts.css` 加载，不依赖外部 CDN，目录简洁且支持浏览器缓存。
 - **深色 / 浅色模式切换**：默认跟随系统设置，并可在顶部标题栏一键平滑切换（缓入缓出过渡）且记住偏好。
 
 ### 关于苹方和微软雅黑
@@ -93,15 +93,15 @@ IBM 企业字体 Plex 家族的简体中文版，中文部分由韩国字体公�
 ```
 index.html          对比网页
 fonts/
-  fonts.css         独立字体样式表（@font-face 声明）
-  noto-sans-sc/     Noto Sans SC Regular (400) woff2 分片字体文件
-  ibm-plex-sans-sc/ IBM Plex Sans SC Regular (400) woff2 字体文件
+  fonts.css                      独立字体样式表（@font-face 声明）
+  noto-sans-sc-regular.woff2     Noto Sans SC Regular (400) 完整字体文件
+  ibm-plex-sans-sc-regular.woff2 IBM Plex Sans SC Regular (400) 完整字体文件
 licenses/           自带字体的开源授权文件
 README.md           本说明
 ```
 
 ## 字体授权
 
-- Noto Sans SC：SIL Open Font License 1.1，见 `licenses/NotoSansSC-OFL.txt`。字体文件来自 [Fontsource](https://fontsource.org/fonts/noto-sans-sc)。
+- Noto Sans SC：SIL Open Font License 1.1，见 `licenses/NotoSansSC-OFL.txt`。字体文件来自 [notofonts/noto-cjk](https://github.com/notofonts/noto-cjk)。
 - IBM Plex Sans SC：SIL Open Font License 1.1，见 `licenses/IBMPlexSansSC-OFL.txt`。字体文件来自 [IBM/plex](https://github.com/IBM/plex)。
 - 苹方、微软雅黑未包含在本项目中，归各自版权方所有。
